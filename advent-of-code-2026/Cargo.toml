@@ -1,0 +1,9 @@
+[package]
+name = "advent-of-code-2026"
+version = "0.1.0"
+edition = "2021"
+default-run = "advent-of-code-2026"
+
+[[bin]]
+name = "add-day"
+path = "src/bin/add_day.rs"

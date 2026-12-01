@@ -1,5 +1,5 @@
 use plotters::prelude::*;
-use std::{collections::HashSet, fs};
+use std::fs;
 
 #[derive(Copy, Clone, Debug)]
 enum Axis {
